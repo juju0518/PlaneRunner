@@ -1,6 +1,6 @@
 # Plane Runner
 
-See GAMEPLAY.mov for a look into what the gameplay for our game looks like!
+See **GAMEPLAY.mov** for a look into what the gameplay for our game looks like!
 
 This is an endless runner game built with **Unity and C#**.  
 
